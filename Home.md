@@ -1,4 +1,6 @@
-Welcome to the Microcontrollers for Neuroscience course, presented by OpenBehavior!  This course will use the Arduino development environment and the Adafruit PyGamer board to teach the basics of microcontroller programming.  Topics will include:
+## Welcome to the Microcontrollers for Neuroscience course, presented by OpenBehavior!  
+
+This course will use the Arduino development environment and the Adafruit PyGamer board to teach the basics of microcontroller programming.  Topics will include:
 1) Controlling outputs (want to blink an LED?)
 2) Reading from inputs (want to know when a button is pushed?)
 3) Task control (want to turn on an LED whenever you push a button?)
