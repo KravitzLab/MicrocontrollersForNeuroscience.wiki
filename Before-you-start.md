@@ -1,5 +1,4 @@
-## Module 0
-In this module we will:
+Before you start the workshop you will need to:
 1) Install the Arduino development environment
 2) Install the board packages to work with the Adafruit PyGamer in the Arduino development environment
 3) Install the OpenBehavior Arduino library that contains all of the examples you'll need in this course
@@ -12,7 +11,7 @@ In this module we will:
 3) Download the Arduino IDE and install it
 
 ***
-## Install the board packages to work with the Adafruit PyGame
+## Install the board packages to work with the Adafruit PyGamer
 1) Open the boards manager and search for "SAMD"
 2) Install the Arduino SAMD package
 3) Install the Adafruit SAMD package
